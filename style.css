@@ -38,6 +38,9 @@
 /* Sillagio's pages: its bronze on link underlines only, since the light bronze is under 4.5:1 for text. */
 .app-sillagio { --accent: #9a6b2f; }
 @media (prefers-color-scheme: dark) { .app-sillagio { --accent: #d9a85b; } }
+/* Boceto's pages: its blue on link underlines. */
+.app-boceto { --accent: #1d4ed8; }
+@media (prefers-color-scheme: dark) { .app-boceto { --accent: #6b93ff; } }
 
 * { box-sizing: border-box; }
 body {
