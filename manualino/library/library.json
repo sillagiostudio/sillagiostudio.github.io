@@ -1,6 +1,6 @@
 {
- "version": "c4b6160756b3",
- "revision": 4,
+ "version": "36980d67a267",
+ "revision": 5,
  "format": 1,
  "areas": [
   {
@@ -623,7 +623,7 @@
      "title": "Clear the floor",
      "text": "Cables, socks, coins. Pick up anything small enough to be sucked in or long enough to get tangled.",
      "alt": "A teenager, seen from behind, reaches for a cable, a sock and a coin on the floor. A vacuum cleaner waits nearby.",
-     "image": "vacuum-1c-24ccaff7.heic",
+     "image": "vacuum-1c-70c4c813.heic",
      "width": 453,
      "height": 320,
      "wide": {
