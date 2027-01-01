@@ -1,6 +1,6 @@
 {
- "version": "ebf2759ef270",
- "revision": 6,
+ "version": "e42e31382978",
+ "revision": 8,
  "format": 1,
  "areas": [
   {
@@ -1266,6 +1266,1038 @@
      "text": "Lid closed, in the usual place. Bring the bin back once it’s been emptied, then wash your hands.",
      "alt": "Two wheelie bins outside with their lids closed.",
      "image": "take-bins-out-7-698015ec.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "clean-microwave",
+   "title": "Clean the microwave",
+   "area": "kitchen",
+   "minutes": 10,
+   "needs": "A microwave-safe bowl, half a lemon, a cloth",
+   "search": "microwave splatter exploded food smell lemon steam",
+   "added": "2027-01-02",
+   "cover": "clean-microwave-3-c3e37470.heic",
+   "panels": [
+    {
+     "title": "Check what’s safe",
+     "text": "Nothing metal goes in a microwave. Use a bowl that says it’s microwave-safe.",
+     "alt": "A teenager, seen from behind, at a worktop beside a microwave splattered with food.",
+     "image": "clean-microwave-1c-910ceb13.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "clean-microwave-1-902c30d2.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Water and lemon",
+     "text": "Put a mugful of water in the bowl and squeeze in half a lemon. Leave a wooden spoon in it, so it can’t suddenly boil over.",
+     "alt": "A hand squeezes half a lemon into a bowl of water with a wooden spoon in it.",
+     "image": "clean-microwave-2-1b085f46.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Heat for three minutes",
+     "text": "It should bubble and fill the microwave with steam. Stay nearby.",
+     "alt": "The bowl steams inside the microwave. The display says 3 minutes.",
+     "image": "clean-microwave-3-c3e37470.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Leave the door shut",
+     "text": "Wait five minutes. The steam loosens the mess, and the water needs time to calm down. It’s hot enough to scald.",
+     "alt": "A closed microwave full of steam, marked Wait 5 minutes.",
+     "image": "clean-microwave-4-e9240d6f.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Lift out, then wipe",
+     "text": "Use oven gloves for the bowl. Wipe the roof, the sides and the floor with a damp cloth.",
+     "alt": "A hand wipes the inside of the microwave with a cloth.",
+     "image": "clean-microwave-5-532041e8.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Wash the plate",
+     "text": "The glass plate lifts out. Wash it with washing-up liquid, but let it cool first or it could crack.",
+     "alt": "A hand washes the glass plate with a soapy cloth.",
+     "image": "clean-microwave-6-16d00ec8.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Put it back together",
+     "text": "Dry everything, including the door. Next time, cover your food and there’ll be less to clean.",
+     "alt": "The microwave with its door open, clean and dry, with the glass plate back in.",
+     "image": "clean-microwave-7-7877088f.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "cook-pasta",
+   "title": "Cook pasta",
+   "area": "kitchen",
+   "minutes": 20,
+   "needs": "Dried pasta, salt, a big pan, a colander",
+   "search": "spaghetti penne dinner boil water cooking hungry tea supper meal",
+   "added": "2027-01-02",
+   "cover": "cook-pasta-4-c288494d.heic",
+   "panels": [
+    {
+     "title": "Big pan, plenty of water",
+     "text": "Fill it about two-thirds full and turn the heat up. Put the lid on and it’ll boil faster.",
+     "alt": "A teenager, seen from behind, holds the handle side of a big pan of steaming water. Pasta and salt are ready on the worktop.",
+     "image": "cook-pasta-1c-8564119f.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "cook-pasta-1-dc18100a.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Weigh it out",
+     "text": "Around 75 g of dried pasta each is enough, or 100 g if you’re hungry. It nearly doubles in size.",
+     "alt": "Kitchen scales with a bowl of dried pasta, showing 75 grams.",
+     "image": "cook-pasta-2-a1745ba3.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Boil, then add salt",
+     "text": "Wait for big bubbles. Add a teaspoon of salt, then tip the pasta in gently so it doesn’t splash.",
+     "alt": "A hand shakes salt into a pan of bubbling water.",
+     "image": "cook-pasta-3-76c89c74.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Stir, then set a timer",
+     "text": "Stir for the first minute so it doesn’t stick. Cook it for the time on the packet, with the pan handle turned in.",
+     "alt": "A hand stirs pasta in the pan with a wooden spoon.",
+     "image": "cook-pasta-4-c288494d.heic",
+     "width": 453,
+     "height": 320,
+     "timer": {
+      "minutes": 10,
+      "ask": "How long does the packet say?",
+      "title": "Your pasta should be ready",
+      "text": "Try a piece, then drain it.",
+      "panel": 5
+     }
+    },
+    {
+     "title": "Taste it early",
+     "text": "Two minutes before the end, fish a piece out and let it cool. It should be soft with a little bite.",
+     "alt": "A hand holds up one steaming piece of pasta on a fork. A note says Blow first.",
+     "image": "cook-pasta-5-757e5c85.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Drain it in the sink",
+     "text": "Turn off the heat. Ladle out half a mug of the water, then pour slowly, away from you. The steam can burn.",
+     "alt": "Water pours from a tilted pan into a colander of pasta in the sink.",
+     "image": "cook-pasta-6-fdc90f1d.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Mix in the sauce",
+     "text": "Stir it through while the pasta’s hot. A splash of the water you saved helps the sauce stick.",
+     "alt": "A bowl of pasta in sauce, with a mug beside it.",
+     "image": "cook-pasta-7-56c63bd4.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "use-leftovers",
+   "title": "Use up leftovers",
+   "area": "kitchen",
+   "minutes": 10,
+   "needs": "Tubs with lids, a pen",
+   "search": "leftover food reheat rice microwave fridge safe eat tomorrow takeaway freeze",
+   "added": "2027-01-02",
+   "cover": "use-leftovers-3-ca242656.heic",
+   "panels": [
+    {
+     "title": "Don’t leave it out",
+     "text": "Get leftovers in the fridge within one to two hours. For rice, make it one hour.",
+     "alt": "A teenager, seen from behind, moves food from a big bowl into tubs. A sign says 1 to 2 hours.",
+     "image": "use-leftovers-1c-459cd070.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "use-leftovers-1-139860e1.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Small, shallow tubs",
+     "text": "Food cools faster when it’s spread out. Put the lid on and write the day on it.",
+     "alt": "Two shallow tubs of food with lids on, each labelled Mon.",
+     "image": "use-leftovers-2-742812b3.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Know the limits",
+     "text": "Eat cooked rice within a day. Eat most other leftovers within two.",
+     "alt": "A tub of rice marked 1 day, and a tub of other food marked 2 days.",
+     "image": "use-leftovers-3-ca242656.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Or freeze it",
+     "text": "If you won’t eat it in time, freeze it straight away. Thaw it in the fridge, then eat it within a day.",
+     "alt": "Tubs on the shelves of a freezer at minus 18 degrees.",
+     "image": "use-leftovers-4-4bd45a29.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Stir halfway through",
+     "text": "Microwaves leave cold patches. Heat it, stir it, then heat it again.",
+     "alt": "A bowl of food steams in the microwave, with an arrow to show stirring.",
+     "image": "use-leftovers-5-962f36bb.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Hot all the way through",
+     "text": "It should be steaming in the middle. Only reheat it once, and don’t save what’s left.",
+     "alt": "A spoon stirs a steaming bowl of food. A sign says Once only.",
+     "image": "use-leftovers-6-c5e6833d.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Not sure? Bin it",
+     "text": "If you can’t remember how old it is, throw it away. Food can make you ill and still smell fine.",
+     "alt": "A hand tips a tub of old, mouldy food into the bin.",
+     "image": "use-leftovers-7-ed320474.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "wash-bedding",
+   "title": "Wash bedding and towels",
+   "area": "clothes",
+   "minutes": 15,
+   "needs": "Detergent, a washing machine",
+   "search": "sheets duvet cover pillowcase towels laundry 60 bed linen",
+   "added": "2027-01-02",
+   "cover": "wash-bedding-4-a8786d3a.heic",
+   "panels": [
+    {
+     "title": "Strip and shake",
+     "text": "Take off the sheets, pillowcases and duvet cover. Shake out any socks hiding inside, then do the cover up so things don’t get trapped.",
+     "alt": "A teenager, seen from behind, between a pile of sheets and a bed.",
+     "image": "wash-bedding-1c-5fdf7588.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "wash-bedding-1-88f9047c.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Read the label",
+     "text": "Never go hotter than the number on it. Silk and wool need a cool, gentle wash.",
+     "alt": "A hand holds a care label with the 40 degree washing symbol circled.",
+     "image": "wash-bedding-2-6a2bc7b4.heic",
+     "width": 453,
+     "height": 320,
+     "guide": "washing-symbols"
+    },
+    {
+     "title": "Wash them separately",
+     "text": "60° is good for cotton bedding, and for any washing after someone’s been ill. 40° is fine for everyday towels.",
+     "alt": "White bedding marked 60 degrees and coloured towels marked 40 degrees, in separate piles.",
+     "image": "wash-bedding-3-bc040252.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Don’t cram it in",
+     "text": "Fill the drum three-quarters full at most. Sheets and towels need room to move or they won’t get clean.",
+     "alt": "A washing machine drum with space left above the sheets.",
+     "image": "wash-bedding-4-a8786d3a.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Skip the softener",
+     "text": "It leaves a coating that stops towels soaking up water. Use the amount of detergent the packet says.",
+     "alt": "A hand pours detergent into the drawer. A bottle of fabric softener has a cross on it.",
+     "image": "wash-bedding-5-a9963b83.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Dry it right through",
+     "text": "Hang it up as soon as it’s done. Put it away damp and it’ll smell musty.",
+     "alt": "A sheet and a towel pegged on a washing line.",
+     "image": "wash-bedding-6-7b43181e.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Fold it and swap it",
+     "text": "Wash sheets every week or two, and towels after three to five uses. Hang towels up between uses.",
+     "alt": "Folded sheets and towels on shelves.",
+     "image": "wash-bedding-7-f4ee1fa8.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "iron-shirt",
+   "title": "Iron a shirt",
+   "area": "clothes",
+   "minutes": 10,
+   "needs": "An iron, an ironing board, a water spray",
+   "search": "ironing creases wrinkles crumpled smart interview school uniform steam",
+   "added": "2027-01-02",
+   "cover": "iron-shirt-5-5619fb42.heic",
+   "panels": [
+    {
+     "title": "Set up safely",
+     "text": "Stand the board somewhere steady, with the cable where nobody can trip on it. Don’t leave a hot iron, even for a minute.",
+     "alt": "A teenager, seen from behind, at an ironing board, with one hand on the iron. Its cable runs neatly to a wall socket.",
+     "image": "iron-shirt-1c-81724edd.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "iron-shirt-1-7677e80e.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Match the heat",
+     "text": "One dot on the label is cool, two is medium, three is hot. If the iron’s crossed out, don’t iron it.",
+     "alt": "A care label with a two-dot iron, next to an iron dial set to two dots.",
+     "image": "iron-shirt-2-db7802c2.heic",
+     "width": 453,
+     "height": 320,
+     "guide": "washing-symbols"
+    },
+    {
+     "title": "Start with the collar",
+     "text": "Do it while the shirt’s slightly damp. Iron from the points in to the middle, so you don’t push creases into the corners.",
+     "alt": "A hand irons a shirt collar, moving from the point towards the middle.",
+     "image": "iron-shirt-3-75e39847.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Cuffs, then sleeves",
+     "text": "Lay the sleeve flat along its seam and smooth it with your hand. Keep your fingers well clear of the iron.",
+     "alt": "A hand irons along a shirt sleeve that is lying flat.",
+     "image": "iron-shirt-4-dc75bbc0.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Front and back",
+     "text": "Go round the buttons, not over them. Keep the iron moving so nothing scorches.",
+     "alt": "A hand irons the front of a shirt, next to the buttons.",
+     "image": "iron-shirt-5-5619fb42.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Stand it up, switch it off",
+     "text": "Unplug it and leave it standing until it’s cold. If you get burnt, hold it under cool running water for 20 minutes.",
+     "alt": "The iron stands upright on the board with its plug pulled out.",
+     "image": "iron-shirt-6-96981a60.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Hang it straight away",
+     "text": "Do up the top button and let it cool on the hanger. Warm shirts crease again easily.",
+     "alt": "An ironed shirt on a hanger with the top button done up.",
+     "image": "iron-shirt-7-7a572411.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "clean-trainers",
+   "title": "Clean your trainers",
+   "area": "clothes",
+   "minutes": 20,
+   "needs": "An old toothbrush, washing-up liquid, newspaper",
+   "search": "shoes sneakers muddy white smelly laces scrub kicks",
+   "added": "2027-01-02",
+   "cover": "clean-trainers-5-804aacc0.heic",
+   "panels": [
+    {
+     "title": "Let the mud dry",
+     "text": "Dry mud brushes off. Wet mud spreads. Suede and leather need their own cleaner, so this is for fabric and mesh.",
+     "alt": "A teenager, seen from behind, next to a pair of muddy trainers. Soap and a brush are on a table.",
+     "image": "clean-trainers-1c-42c3d825.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "clean-trainers-1-ab7163ec.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Take the laces out",
+     "text": "Wash them by hand in soapy water, then leave them to dry.",
+     "alt": "A hand pulls the lace out of a muddy trainer.",
+     "image": "clean-trainers-2-e9f00e7d.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Brush off the dirt",
+     "text": "Use a dry brush and do it outside. Get into the grooves underneath too.",
+     "alt": "A hand brushes dry mud off the sole of a trainer, outside.",
+     "image": "clean-trainers-3-b4215c04.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Scrub with soapy water",
+     "text": "Mix warm water with a little washing-up liquid. Scrub the soles hard and the fabric gently.",
+     "alt": "A hand scrubs a trainer with a soapy brush, beside a bowl of suds.",
+     "image": "clean-trainers-4-cdb26a65.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Press off the suds",
+     "text": "Use a clean, damp cloth. Press rather than rub, and don’t soak them.",
+     "alt": "A hand presses a cloth onto a trainer.",
+     "image": "clean-trainers-5-804aacc0.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Stuff them with paper",
+     "text": "Newspaper soaks up the water and keeps their shape. Change it when it gets damp.",
+     "alt": "A hand pushes crumpled paper into a trainer.",
+     "image": "clean-trainers-6-2b4efb50.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Dry them slowly",
+     "text": "Leave them somewhere airy overnight. Radiators and tumble dryers can crack the glue and warp the soles.",
+     "alt": "A trainer dries by an open window. The radiator has a cross on it.",
+     "image": "clean-trainers-7-5e579845.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "sew-button",
+   "title": "Sew on a button",
+   "area": "clothes",
+   "minutes": 15,
+   "needs": "A needle, thread, the button, scissors",
+   "search": "button fell off mend repair shirt coat sewing needle thread fix",
+   "added": "2027-01-02",
+   "cover": "sew-button-5-7b7da98e.heic",
+   "panels": [
+    {
+     "title": "Find a match",
+     "text": "Check inside the shirt for a spare button, often on the side seam. Pick thread the same colour as the fabric.",
+     "alt": "A teenager, seen from behind, holds up a shirt with one button missing. Thread, a button and scissors are on a table.",
+     "image": "sew-button-1c-2538191d.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "sew-button-1-dff25abc.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Thread it double",
+     "text": "Pull an arm’s length through the needle, bring the two ends together and tie a knot.",
+     "alt": "A hand holds a needle with doubled thread. The knot at the end is circled.",
+     "image": "sew-button-2-d8bb609e.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Mark the spot",
+     "text": "Do up the other buttons so the shirt lies flat. Put the new one where it lines up with the hole.",
+     "alt": "A cross marks where the button goes, in line with the buttonhole.",
+     "image": "sew-button-3-d2b1b7d1.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Up one hole, down the next",
+     "text": "Lay a matchstick across the button and sew over it six times. It stops you pulling too tight. Watch your fingers.",
+     "alt": "A hand sews through a button, over a matchstick laid across it.",
+     "image": "sew-button-4-2a911246.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Wrap it underneath",
+     "text": "Slide the matchstick out. Wind the thread round under the button three or four times.",
+     "alt": "A hand winds thread round the stitches under the button.",
+     "image": "sew-button-5-7b7da98e.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Finish at the back",
+     "text": "Make a few tiny stitches on top of each other, then pass the needle through the loop. Pull it tight and snip.",
+     "alt": "Stitches on the back of the fabric, with a loop of thread and scissors ready to cut.",
+     "image": "sew-button-6-76d0c9de.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Give it a tug",
+     "text": "It should feel firm, with a bit of room to do up. Put the needle away straight away so nobody finds it with a foot.",
+     "alt": "A hand tugs a button that has been sewn back on.",
+     "image": "sew-button-7-3ea3a310.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "mop-floor",
+   "title": "Mop a floor",
+   "area": "home",
+   "minutes": 15,
+   "needs": "A mop, a bucket, floor cleaner",
+   "search": "mopping kitchen floor sticky spill dirty tiles laminate wood",
+   "added": "2027-01-02",
+   "cover": "mop-floor-5-c1144a5b.heic",
+   "panels": [
+    {
+     "title": "Clear it, then sweep",
+     "text": "Move the chairs and vacuum or sweep first. Mopping over crumbs just makes paste.",
+     "alt": "A teenager, seen from behind, in a room with the chairs up on the table. Crumbs are on the floor, and a broom stands ready.",
+     "image": "mop-floor-1c-e6f148d4.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "mop-floor-1-3e5abeed.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Know your floor",
+     "text": "Tiles and vinyl can take a damp mop. Wood and laminate swell if they get wet, so keep the mop barely damp.",
+     "alt": "Two kinds of floor. Tiles are marked damp, and wood is marked barely.",
+     "image": "mop-floor-2-7c63fbba.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Mix the cleaner",
+     "text": "Warm water and the amount it says on the bottle. Too much leaves the floor sticky.",
+     "alt": "A hand pours floor cleaner into a bucket of water.",
+     "image": "mop-floor-3-e80b5a5d.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Wring it right out",
+     "text": "The mop should be damp, not dripping. If it leaves puddles, wring it again.",
+     "alt": "A hand twists a mop to squeeze out water over a bucket.",
+     "image": "mop-floor-4-e44723c2.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Work back to the door",
+     "text": "Start in the far corner and go backwards, so you don’t walk over the clean part.",
+     "alt": "A mop on a floor, with an arrow that goes back towards the door.",
+     "image": "mop-floor-5-c1144a5b.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Change dirty water",
+     "text": "Rinse the mop often. When the water looks grey, tip it down the toilet and start fresh.",
+     "alt": "A bucket of dirty water with a cross on it, and a bucket of clean water beside it.",
+     "image": "mop-floor-6-2b2cfd88.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Let it dry",
+     "text": "Open a window and warn people it’s slippery. Rinse the mop and stand it head up to dry.",
+     "alt": "A clean floor beside an open window. The mop stands with its head up.",
+     "image": "mop-floor-7-ff6afb82.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "unblock-sink",
+   "title": "Unblock a sink",
+   "area": "home",
+   "minutes": 20,
+   "needs": "Rubber gloves, a sink plunger, a bucket, old cloths",
+   "search": "blocked sink drain slow water won’t drain plughole plunger hair smell",
+   "added": "2027-01-02",
+   "cover": "unblock-sink-4-9e3c8110.heic",
+   "panels": [
+    {
+     "title": "Gloves on, bail it out",
+     "text": "Scoop out the standing water. If anyone’s already used drain cleaner, stop there. It can burn skin and eyes.",
+     "alt": "A teenager, seen from behind, wearing gloves, at a kitchen sink full of water. A bucket stands beside it.",
+     "image": "unblock-sink-1c-c4e2b6d7.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "unblock-sink-1-16f3527e.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Check the plughole",
+     "text": "Lift out the plug and pull out any hair or food. Put it in the bin. That’s often all it is.",
+     "alt": "A gloved hand pulls hair and food out of a plughole.",
+     "image": "unblock-sink-2-0631a544.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Plunge it",
+     "text": "Run enough water to cover the plunger. Block the overflow hole with a wet cloth, then push and pull hard for a minute.",
+     "alt": "A gloved hand pushes a plunger up and down in a sink. A cloth blocks the overflow hole.",
+     "image": "unblock-sink-3-1f6c875c.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Still blocked? Look below",
+     "text": "Check you’re allowed to take it apart. Put a bucket under the U-bend, then unscrew both collars by hand.",
+     "alt": "The bend in the pipe under a sink, with a bucket below it. Arrows show the two collars turning.",
+     "image": "unblock-sink-4-9e3c8110.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Clean the bend",
+     "text": "Keep the rubber seals safe. Scrape the gunk into the bin and wash the bend in another sink.",
+     "alt": "A gloved hand cleans the inside of the bend with a brush.",
+     "image": "unblock-sink-5-14d2523b.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Put it back, hand-tight",
+     "text": "Line up the seals and screw it on by hand. Too tight can crack it. Run the tap and check for drips before you move the bucket.",
+     "alt": "A gloved hand tightens a collar on the pipe. The bucket is still underneath.",
+     "image": "unblock-sink-6-cf24172c.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Keep fat out of the sink",
+     "text": "Let it cool, then scrape it into the bin. Fat sets hard in the pipes. If water still won’t go down, it needs a plumber.",
+     "alt": "A hand tilts a pan over a bin so the cold fat drops in.",
+     "image": "unblock-sink-7-a45671fa.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "change-bulb",
+   "title": "Change a light bulb",
+   "area": "home",
+   "minutes": 10,
+   "needs": "The right bulb, a steady stepladder",
+   "search": "lightbulb lamp light blown not working bayonet screw LED fitting ceiling",
+   "added": "2027-01-02",
+   "cover": "change-bulb-5-8eae0ab0.heic",
+   "panels": [
+    {
+     "title": "Switch it off",
+     "text": "If two switches work the same light, turn it off at the fuse box too, so you can be sure it’s off.",
+     "alt": "A teenager, seen from behind, switches off a wall switch. A ceiling light and a lamp are off.",
+     "image": "change-bulb-1c-72b0e0c0.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "change-bulb-1-93ba4399.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Let it cool",
+     "text": "Old-style bulbs get hot enough to burn. Give it ten minutes.",
+     "alt": "A hot light bulb with a clock beside it and a sign that says Wait.",
+     "image": "change-bulb-2-c389675b.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Stand on something steady",
+     "text": "Use a stepladder with all its feet flat on the floor. Not a swivel chair, and not a pile of books.",
+     "alt": "A stepladder standing with its feet flat on the floor.",
+     "image": "change-bulb-3-d683d9ca.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Take the old one out",
+     "text": "Screw type: turn it anticlockwise. Bayonet: push in, then turn. If the glass is broken or the fitting’s scorched, leave it alone.",
+     "alt": "Two bulbs side by side. The screw type turns. The bayonet type pushes in, then turns.",
+     "image": "change-bulb-4-d724ece6.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Match the new one",
+     "text": "Same kind of cap and a similar size. Check the watts are no higher than the limit marked on the fitting.",
+     "alt": "A bulb next to its box, with a note that says Same cap, same size.",
+     "image": "change-bulb-5-8eae0ab0.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Put the new one in",
+     "text": "Turn it until it’s snug, not tight. Get down, then switch the light on.",
+     "alt": "A hand turns a new bulb into the fitting.",
+     "image": "change-bulb-6-aab6bd02.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Recycle the old one",
+     "text": "Many shops and recycling centres take LED and energy-saving bulbs. Keep those out of the kitchen bin.",
+     "alt": "An old bulb goes into a bulb recycling box. The kitchen bin has a cross on it.",
+     "image": "change-bulb-7-5feaf472.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "water-plants",
+   "title": "Water the houseplants",
+   "area": "home",
+   "minutes": 5,
+   "needs": "A small watering can or jug",
+   "search": "plant dying drooping yellow leaves pot watering indoor",
+   "added": "2027-01-02",
+   "cover": "water-plants-3-78af001f.heic",
+   "panels": [
+    {
+     "title": "See who needs it",
+     "text": "Plants don’t all need water on the same day. Check each one first.",
+     "alt": "A teenager, seen from behind, checks a large plant, holding a watering can. Two small plants sit by the window.",
+     "image": "water-plants-1c-c2573e06.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "water-plants-1-8bd7c130.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Use your finger",
+     "text": "Push it a few centimetres into the soil. It’s a better test than looking at the top.",
+     "alt": "A finger pushed into the soil of a plant pot, 2 to 3 centimetres deep.",
+     "image": "water-plants-2-e7d43b0b.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Dry or damp?",
+     "text": "If it feels dry, water it. If it’s still damp, leave it and check again in a few days.",
+     "alt": "Dry, cracked soil marked Water it, and damp soil marked Wait.",
+     "image": "water-plants-3-78af001f.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Water the soil",
+     "text": "Pour slowly round the base, not over the leaves. Stop when water comes out of the bottom.",
+     "alt": "A hand pours water from a can onto the soil of a plant.",
+     "image": "water-plants-4-3feaf823.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Tip away the extra",
+     "text": "Empty the saucer or outer pot after a few minutes. Roots rot if they sit in water.",
+     "alt": "A plant pot standing in a saucer of water, with an arrow showing the water being tipped away.",
+     "image": "water-plants-5-c805e328.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Too much is worse",
+     "text": "Yellow leaves and soggy soil usually mean too much water. Let it dry out before you water it again.",
+     "alt": "A drooping yellow plant in a puddle, marked with a cross, next to a healthy green one.",
+     "image": "water-plants-6-aa0fef9a.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Check once a week",
+     "text": "Pick a day and stick to it. Most plants need less in winter, when they’re hardly growing.",
+     "alt": "A plant on a windowsill beside a calendar.",
+     "image": "water-plants-7-435f36dc.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "wash-sports-kit",
+   "title": "Wash your sports kit",
+   "area": "you",
+   "minutes": 10,
+   "needs": "Detergent, a washing machine",
+   "search": "PE kit gym clothes football sweaty smelly stinks leggings jersey mud",
+   "added": "2027-01-02",
+   "cover": "wash-sports-kit-4-64cef1ce.heic",
+   "panels": [
+    {
+     "title": "Out of the bag",
+     "text": "Take it out as soon as you get home. If you can’t wash it yet, hang it up. Damp kit in a bag starts to smell.",
+     "alt": "A teenager, seen from behind, takes a smelly top out of a sports bag.",
+     "image": "wash-sports-kit-1c-ac21116d.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "wash-sports-kit-1-d8507ef4.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Read the label",
+     "text": "Most sports kit wants a cool wash. Heat can ruin the stretch.",
+     "alt": "A hand holds a care label with the 30 degree washing symbol circled.",
+     "image": "wash-sports-kit-2-4ef8d4e3.heic",
+     "width": 453,
+     "height": 320,
+     "guide": "washing-symbols"
+    },
+    {
+     "title": "Turn it inside out",
+     "text": "The sweat’s on the inside, so that’s the side that needs washing.",
+     "alt": "A top turned inside out, with its seams and label showing.",
+     "image": "wash-sports-kit-3-4466fdd6.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Get the mud off",
+     "text": "Let it dry and brush it off outside, or you’ll just wash it into everything else.",
+     "alt": "A hand brushes dry mud off a white top.",
+     "image": "wash-sports-kit-4-64cef1ce.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Cool wash, no softener",
+     "text": "Softener coats the fabric and traps the smell. Go easy on the detergent too, because extra doesn’t rinse out.",
+     "alt": "A top in a washing machine set to 30 degrees. A bottle of fabric softener has a cross on it.",
+     "image": "wash-sports-kit-5-b3db68f7.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Hang it up to dry",
+     "text": "It dries quickly. Keep it out of a hot tumble dryer unless the label says it’s fine.",
+     "alt": "A top and shorts pegged on a washing line.",
+     "image": "wash-sports-kit-6-b0ccb67b.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Pack it for next time",
+     "text": "Only once it’s completely dry. Put a spare pair of socks in too.",
+     "alt": "Folded clean kit ready to go back into the sports bag.",
+     "image": "wash-sports-kit-7-62a0073f.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "shave",
+   "title": "Shave without the sting",
+   "area": "you",
+   "minutes": 10,
+   "needs": "A sharp razor of your own, shaving gel, warm water",
+   "search": "shaving razor beard moustache legs armpits hair cuts bumps rash first time",
+   "added": "2027-01-02",
+   "cover": "shave-5-d3a67de2.heic",
+   "panels": [
+    {
+     "title": "Warm water first",
+     "text": "Shave after a shower, or hold a warm, damp cloth on your skin for a couple of minutes. Soft hair cuts more easily.",
+     "alt": "A teenager, seen from behind, at a bathroom sink with a steamy mirror.",
+     "image": "shave-1c-6c1033c9.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "shave-1-93b56e04.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Use your own razor",
+     "text": "A sharp, clean blade drags less. Don’t share razors, because they can pass on infections.",
+     "alt": "A razor with its blade circled, beside a pack of new blades.",
+     "image": "shave-2-701078c7.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Cover it in gel",
+     "text": "Use shaving gel or cream, not a dry razor. Put more on if it dries out.",
+     "alt": "A hand spreads shaving gel over skin with short hairs.",
+     "image": "shave-3-d1110689.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Go the way the hair grows",
+     "text": "Use short, light strokes. Shaving against the grain is what causes most bumps, on your face or your legs.",
+     "alt": "A hand draws a razor through the gel in the direction the hairs point, leaving a smooth strip.",
+     "image": "shave-4-6bc8e51e.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Rinse after every stroke",
+     "text": "A clogged blade pulls. Try not to go over the same place more than twice.",
+     "alt": "A hand rinses a razor under a running tap.",
+     "image": "shave-5-d3a67de2.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Rinse and moisturise",
+     "text": "Rinse with cool water, pat dry and use a plain moisturiser. Nicked yourself? Press a clean tissue on it.",
+     "alt": "Drops of water marked Cool rinse, and a bottle of moisturiser.",
+     "image": "shave-6-041e7e3a.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Let the razor dry",
+     "text": "Rinse it and keep it out of the shower. Change the blade after five to seven shaves, or sooner if it drags.",
+     "alt": "A razor drying in a mug. A note says to change the blade after 5 to 7 shaves.",
+     "image": "shave-7-367fff20.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "pack-trip",
+   "title": "Pack for a trip",
+   "area": "you",
+   "minutes": 30,
+   "needs": "A bag, a list",
+   "search": "packing suitcase holiday school trip sleepover luggage backpack list travel",
+   "added": "2027-01-02",
+   "cover": "pack-trip-5-7f0a069b.heic",
+   "panels": [
+    {
+     "title": "Start the day before",
+     "text": "Check the weather, how many nights you’re away and how big a bag you can take.",
+     "alt": "A teenager, seen from behind, holds a list beside an open suitcase on a bed.",
+     "image": "pack-trip-1c-3002c157.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "pack-trip-1-8edcc03b.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Write a list",
+     "text": "Go through a normal day, from waking up to bed, and note what you use. Tick things off as they go in.",
+     "alt": "A hand ticks things off a packing list.",
+     "image": "pack-trip-2-146e7467.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Lay it all out",
+     "text": "Pants and socks for each day, plus a spare. Tops for each day, and bottoms you can wear twice.",
+     "alt": "T-shirts, socks, trousers and underwear laid out in rows.",
+     "image": "pack-trip-3-4982a972.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Heavy things first",
+     "text": "Shoes and jeans near the wheels, or close to your back. Roll T-shirts to save space and stuff socks into shoes.",
+     "alt": "An open suitcase with rolled T-shirts along the top and heavier things below.",
+     "image": "pack-trip-4-23ee0199.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Seal the liquids",
+     "text": "Put them in a clear bag in case they leak. If you’re flying, check your airport’s limit. Many still say 100 ml each.",
+     "alt": "Three small bottles in a sealed clear bag, marked 100 millilitres.",
+     "image": "pack-trip-5-7f0a069b.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Keep the important bits on you",
+     "text": "Passport or tickets, medicine, phone, charger and money. Power banks must go in your hand luggage.",
+     "alt": "A passport, a phone with its charger, and some medicine.",
+     "image": "pack-trip-6-85b4515f.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Last look round",
+     "text": "Check the bathroom and the sockets by your bed. Put your name and number on the bag.",
+     "alt": "A packed suitcase with a name label, standing by the door.",
+     "image": "pack-trip-7-8b89f600.heic",
      "width": 453,
      "height": 320
     }
