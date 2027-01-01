@@ -1,0 +1,1007 @@
+{
+ "version": "c4b6160756b3",
+ "revision": 4,
+ "format": 1,
+ "areas": [
+  {
+   "id": "kitchen",
+   "title": "Kitchen"
+  },
+  {
+   "id": "clothes",
+   "title": "Clothes"
+  },
+  {
+   "id": "room",
+   "title": "Your room"
+  },
+  {
+   "id": "bathroom",
+   "title": "Bathroom"
+  },
+  {
+   "id": "you",
+   "title": "You"
+  }
+ ],
+ "comics": [
+  {
+   "id": "load-dishwasher",
+   "title": "Load the dishwasher",
+   "area": "kitchen",
+   "minutes": 10,
+   "needs": "One dishwasher tablet",
+   "search": "dishes plates pans tablet dirty stack fill dishwasher",
+   "added": "2027-01-01",
+   "cover": "load-dishwasher-5-70f72199.heic",
+   "panels": [
+    {
+     "title": "Look",
+     "text": "Plates, pans, glasses. Most of it can go in the dishwasher, and it takes about ten minutes.",
+     "alt": "A teenager, seen from behind, looks at a worktop of dirty plates, glasses and pans beside a dishwasher.",
+     "image": "load-dishwasher-1c-d64aa559.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "load-dishwasher-1-16e74ff9.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Check inside first",
+     "text": "If the last load is still in there and clean, put it away before you start.",
+     "alt": "An open dishwasher still full of clean glasses and plates, with an arrow showing the lower rack sliding out.",
+     "image": "load-dishwasher-2-24d32dc0.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Scrape, don’t rinse",
+     "text": "Push leftover food into the bin. The machine deals with the rest.",
+     "alt": "Two hands scrape food off a plate into the bin with a fork.",
+     "image": "load-dishwasher-3-0327df4c.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Keep these out",
+     "text": "Sharp kitchen knives, wood, cast iron and delicate glasses. Wash them by hand.",
+     "alt": "A sharp knife, a wooden board and spoon, a cast iron pan and two delicate glasses, each marked with a cross.",
+     "image": "load-dishwasher-4c-337594ba.heic",
+     "width": 440,
+     "height": 402,
+     "wide": {
+      "image": "load-dishwasher-4-53cc448e.heic",
+      "width": 924,
+      "height": 210
+     }
+    },
+    {
+     "title": "Big things go low",
+     "text": "Stand plates in the slots, dirty side facing the middle, where the water sprays up.",
+     "alt": "Plates standing in the lower rack, dirty sides facing the middle, with water spraying up between them.",
+     "image": "load-dishwasher-5-70f72199.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Cups go on top",
+     "text": "Glasses, mugs and small bowls, upside down so they drain. Tilt the bowls.",
+     "alt": "Glasses, a mug and a tilted bowl upside down in the top rack, dripping.",
+     "image": "load-dishwasher-6-fd47e762.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Cutlery in the basket",
+     "text": "Forks and spoons point up. Knives point down, so nobody grabs a blade.",
+     "alt": "A hand lowers a knife, blade down, into a cutlery basket where the forks and spoons point up.",
+     "image": "load-dishwasher-7-c31c2f25.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Spin the arm",
+     "text": "Give it a push. If it hits something, move that thing and try again.",
+     "alt": "A finger pushes the spray arm round under the top rack.",
+     "image": "load-dishwasher-8-881bd585.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Add the tablet",
+     "text": "One tablet goes in the small compartment. Check the packet, then close the lid.",
+     "alt": "A hand puts one tablet into the small compartment in the door.",
+     "image": "load-dishwasher-9-f89f78c3.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Close it, press start",
+     "text": "Push the door until it clicks. When you hear water, it’s running.",
+     "alt": "A finger presses the start button on the closed dishwasher.",
+     "image": "load-dishwasher-10-e193f42e.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "empty-dishwasher",
+   "title": "Empty the dishwasher",
+   "area": "kitchen",
+   "minutes": 5,
+   "needs": "Nothing",
+   "search": "unload dishes clean plates put away quick",
+   "added": "2027-01-01",
+   "cover": "empty-dishwasher-3-7b6378d8.heic",
+   "panels": [
+    {
+     "title": "Check they’re clean",
+     "text": "Clean plates look shiny and smell of nothing. If you can see food, the load still needs to run.",
+     "alt": "A teenager, seen from behind, reaches for an open dishwasher full of clean plates and glasses.",
+     "image": "empty-dishwasher-1c-40c2fe2f.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "empty-dishwasher-1-6154e6c1.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Start at the bottom",
+     "text": "Empty the lower rack first. Water on top can’t drip onto dry plates if they’ve already gone.",
+     "alt": "The lower rack of plates slides out while the glasses above drip.",
+     "image": "empty-dishwasher-2-8916f3d4.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Stack as you go",
+     "text": "Build one pile of plates and one of bowls, then put each pile away in one trip.",
+     "alt": "A hand adds a clean plate to a neat pile.",
+     "image": "empty-dishwasher-3-7b6378d8.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Hold the handles",
+     "text": "Lift cutlery by the handles, so nobody eats off your fingerprints. Mind the knives.",
+     "alt": "A hand lifts a fork out of the basket by its handle.",
+     "image": "empty-dishwasher-4-a298db61.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Tip the mugs",
+     "text": "The bottoms of mugs hold a little water. Tip it into the sink, or dry it with a tea towel.",
+     "alt": "A hand tips water out of a mug over the sink.",
+     "image": "empty-dishwasher-5-ccede9bb.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Find its twin",
+     "text": "Not sure where something lives? Look for one that matches. If there isn’t one, leave it neatly on the side.",
+     "alt": "An open cupboard with two mugs and a dotted outline showing where a third one goes.",
+     "image": "empty-dishwasher-6-d4e706c5.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Leave it ready",
+     "text": "Close the door. Now dirty things can go straight in, and the sink stays clear.",
+     "alt": "The closed dishwasher, showing the word Empty, with a dirty plate ready to go in.",
+     "image": "empty-dishwasher-7-4b0cb13e.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "wash-up",
+   "title": "Wash up by hand",
+   "area": "kitchen",
+   "minutes": 15,
+   "needs": "Washing-up liquid, a sponge",
+   "search": "washing up dishes sink pans pots no dishwasher",
+   "added": "2027-01-01",
+   "cover": "wash-up-2-87c603db.heic",
+   "panels": [
+    {
+     "title": "Scrape and line up",
+     "text": "Food in the bin first. Then wash in order: glasses, cutlery, plates, pans. Cleanest to greasiest.",
+     "alt": "A teenager stands at a sink, with glasses, cutlery, plates and a pan lined up in order.",
+     "image": "wash-up-1c-51f64160.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "wash-up-1-9a1dc2a5.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Hot water, small squirt",
+     "text": "As hot as is comfortable, with one small squirt of washing-up liquid. Rubber gloves help.",
+     "alt": "A hand adds a small squirt of washing-up liquid to a sink of hot water and bubbles.",
+     "image": "wash-up-2-87c603db.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Glasses first",
+     "text": "They need the cleanest water. Sponge the rim and the inside, where lips have been.",
+     "alt": "One hand holds a glass while the other brings a sponge to it.",
+     "image": "wash-up-3-817238e7.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Keep knives out",
+     "text": "Never leave a sharp knife under the bubbles, where nobody can see it. Wash each one on its own.",
+     "alt": "A sharp knife lies beside the sink, with a cross over the bubbles.",
+     "image": "wash-up-4-88d3225b.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Soak the pans",
+     "text": "Fill burnt pans with hot soapy water and leave them while you do the plates. Most of it will lift off.",
+     "alt": "A burnt pan full of hot soapy water, with a clock beside it.",
+     "image": "wash-up-5-228c372c.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Change the water",
+     "text": "If it’s greasy or cold, it isn’t cleaning. Let it out and start again.",
+     "alt": "Dirty water drains out of the sink.",
+     "image": "wash-up-6-8f2eefca.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Rinse and rack",
+     "text": "Rinse off the bubbles and let things drip dry. Wipe the sink, wring out the sponge, done.",
+     "alt": "Plates and glasses drip dry in a rack.",
+     "image": "wash-up-7-818b27c2.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "wash-clothes",
+   "title": "Wash your clothes",
+   "area": "clothes",
+   "minutes": 10,
+   "needs": "A detergent capsule, or liquid",
+   "search": "laundry washing machine clothes dirty detergent capsule temperature symbols label",
+   "added": "2027-01-01",
+   "cover": "wash-clothes-6-1369a6f3.heic",
+   "panels": [
+    {
+     "title": "Gather it up",
+     "text": "Wait until you have enough to nearly fill the machine. It’s about ten minutes’ work, then the machine does the rest.",
+     "alt": "A teenager, seen from behind, carries a full basket of clothes to a washing machine.",
+     "image": "wash-clothes-1c-b8402fba.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "wash-clothes-1-7d08d440.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Check the pockets",
+     "text": "Tissues, coins, earbuds. One tissue can cover the whole wash in white bits.",
+     "alt": "A hand pulls a tissue from the pocket of a pair of jeans. A coin sits in the other pocket.",
+     "image": "wash-clothes-2-ca190456.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Read the label",
+     "text": "The number in the tub is the hottest wash it can take. A hand in the tub means hand wash. A crossed-out tub means don’t wash.",
+     "alt": "A hand holds a care label. The washing tub symbol says 30.",
+     "image": "wash-clothes-3-ef93e754.heic",
+     "width": 453,
+     "height": 320,
+     "guide": "washing-symbols"
+    },
+    {
+     "title": "Split the colours",
+     "text": "Whites, darks and brights in separate washes. New dark or bright clothes can leak colour onto everything else.",
+     "alt": "Three separate piles of clothes: whites, darks and brights.",
+     "image": "wash-clothes-4c-3d5fda1e.heic",
+     "width": 453,
+     "height": 420,
+     "wide": {
+      "image": "wash-clothes-4-3d7dd158.heic",
+      "width": 924,
+      "height": 230
+     }
+    },
+    {
+     "title": "Detergent first",
+     "text": "Dry hands, then put a capsule at the back of the empty drum. Shut the pack and keep it where small children can’t reach. Liquid or powder usually goes in the drawer.",
+     "alt": "A hand puts a capsule at the back of the empty drum.",
+     "image": "wash-clothes-5-5d6affe8.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Load it loosely",
+     "text": "Leave a hand’s width free at the top. Clothes need room to move or they won’t get clean.",
+     "alt": "The drum holds dark clothes, with an arrow showing the empty space left at the top.",
+     "image": "wash-clothes-6-1369a6f3.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Pick 30 degrees",
+     "text": "Fine for most everyday clothes. Underwear, towels and bedding are better at 60, if the label allows it.",
+     "alt": "A hand turns the dial to 30 degrees.",
+     "image": "wash-clothes-7-e9d09d1b.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Shut the door, press start",
+     "text": "Push until it clicks. If it won’t start, something is probably caught in the door.",
+     "alt": "A finger presses the start button, with the door shut.",
+     "image": "wash-clothes-8-69588adb.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Set a reminder",
+     "text": "Wet clothes left for hours can start to smell. Then you’d have to wash them again.",
+     "alt": "A phone says the wash finishes in 1 hour 10 minutes. A finger taps Remind me.",
+     "image": "wash-clothes-9-e4d0a081.heic",
+     "width": 453,
+     "height": 320,
+     "timer": {
+      "minutes": 70,
+      "ask": "How long does your machine say?",
+      "title": "Your wash has finished",
+      "text": "Hang it up now, before it starts to smell.",
+      "panel": 9
+     }
+    },
+    {
+     "title": "Hang it straight away",
+     "text": "Give each thing a shake, then hang it with space around it. Fewer creases, and it dries faster.",
+     "alt": "Two T-shirts hang on a rail with space between them.",
+     "image": "wash-clothes-10-108c2c5f.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "dry-fold",
+   "title": "Dry and fold your clothes",
+   "area": "clothes",
+   "minutes": 15,
+   "needs": "An airer or a tumble dryer",
+   "search": "laundry tumble dryer hang airer folding socks t-shirt put away",
+   "added": "2027-01-01",
+   "cover": "dry-fold-6-b916ce80.heic",
+   "panels": [
+    {
+     "title": "Give it space",
+     "text": "Hang things so they don’t touch, near an open window. Keep clothes off the radiator if you can.",
+     "alt": "A teenager, seen from behind, hangs clothes on an airer near an open window.",
+     "image": "dry-fold-1c-f7f398eb.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "dry-fold-1-8a3cbcdd.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Check before the dryer",
+     "text": "A circle in a square means it can go in the tumble dryer. Crossed out means hang it up.",
+     "alt": "Two labels. A circle in a square means the dryer is fine. The same symbol crossed out means hang it up.",
+     "image": "dry-fold-2-f6e1c0e4.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Clean the filter, every time",
+     "text": "Pull out the filter and peel off the fluff. A clogged one dries slowly and can start a fire.",
+     "alt": "A hand peels fluff off a tumble dryer filter.",
+     "image": "dry-fold-3-a8171982.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Is it really dry?",
+     "text": "Feel the waistbands, seams and pockets. Damp clothes turn musty in a drawer.",
+     "alt": "A hand feels the waistband of some trousers, which is still damp.",
+     "image": "dry-fold-4-07416bf2.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Fold a T-shirt",
+     "text": "Face down. Fold both sides in, then bring the bottom up to the neck.",
+     "alt": "A T-shirt face down, then with both sides folded in, then folded up to the neck.",
+     "image": "dry-fold-5-e20f8ab7.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Pair the socks",
+     "text": "Match them now, while they’re all in one place. Fold one over the other.",
+     "alt": "Two matching socks become one folded pair.",
+     "image": "dry-fold-6-b916ce80.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Put it all away",
+     "text": "Straight into the drawer. If it sits on a chair, you’ll be folding it again next week.",
+     "alt": "Folded clothes and paired socks in an open drawer.",
+     "image": "dry-fold-7-2e548227.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "tidy-room",
+   "title": "Tidy your room in 20 minutes",
+   "area": "room",
+   "minutes": 20,
+   "needs": "A timer, a bin bag",
+   "search": "my room is a mess bedroom messy clean floor clothes everywhere",
+   "added": "2027-01-01",
+   "cover": "tidy-room-1c-3c4d5d42.heic",
+   "panels": [
+    {
+     "title": "Set a timer",
+     "text": "You’re not doing everything. You’re doing 20 minutes. Put some music on and start anywhere.",
+     "alt": "A teenager in an untidy bedroom holds up a phone showing a 20-minute timer.",
+     "image": "tidy-room-1c-3c4d5d42.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "tidy-room-1-656f1f1b.heic",
+      "width": 924,
+      "height": 400
+     },
+     "timer": {
+      "minutes": 20,
+      "ask": "How long have you got?",
+      "title": "Time’s up",
+      "text": "Stop there. Your room already looks better.",
+      "panel": 6
+     }
+    },
+    {
+     "title": "Rubbish first",
+     "text": "Walk round once with a bin bag. Wrappers, tissues, empty bottles. Nothing else yet.",
+     "alt": "A hand drops a wrapper into a bin bag.",
+     "image": "tidy-room-2-440432b9.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Cups and plates out",
+     "text": "Take them all to the kitchen in one trip. This is the bit that smells if you leave it.",
+     "alt": "A hand carries two mugs and some plates away in one go.",
+     "image": "tidy-room-3-d2e83878.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Two piles of clothes",
+     "text": "Dirty clothes in the washing basket. Clean ones folded or hung up. Not sure? Smell it.",
+     "alt": "Clothes sorted into two piles, labelled To wash and To keep.",
+     "image": "tidy-room-4-58dd65a9.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Make the bed",
+     "text": "Pull the duvet straight and put the pillow back. It’s the biggest thing in the room, so it changes the most.",
+     "alt": "A hand pulls the duvet straight.",
+     "image": "tidy-room-5-1405aa46.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Clear one surface",
+     "text": "Pick the desk or the bedside table. Put the loose things in one box or drawer, then wipe it.",
+     "alt": "A clear desk with a laptop and one pot for loose things.",
+     "image": "tidy-room-6-bc23c316.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Open the window",
+     "text": "Let some fresh air in. When the timer goes off, stop. You’re finished.",
+     "alt": "Fresh air blows in through an open window.",
+     "image": "tidy-room-7-0f3b7ee7.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "change-bed",
+   "title": "Change your bed",
+   "area": "room",
+   "minutes": 10,
+   "needs": "Clean sheet, duvet cover and pillowcases",
+   "search": "sheets duvet cover pillowcase bedding wash bed",
+   "added": "2027-01-01",
+   "cover": "change-bed-6-f96ee007.heic",
+   "panels": [
+    {
+     "title": "Strip it",
+     "text": "Sheet, pillowcases and duvet cover all come off. Put them straight in the washing basket.",
+     "alt": "A teenager, seen from behind, carries bedding from a bare bed towards a washing basket.",
+     "image": "change-bed-1c-8d62b268.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "change-bed-1-3e850e7e.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Sheet on, corners first",
+     "text": "Hook one top corner over the mattress, then the corner diagonally opposite. The other two go on easily.",
+     "alt": "A hand pulls a corner of the sheet over the mattress.",
+     "image": "change-bed-2-d0d7e5c4.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Fill the pillowcase",
+     "text": "Push the pillow right into the corners, then tuck the flap over the end.",
+     "alt": "A pillow slides into a pillowcase.",
+     "image": "change-bed-3-91333fae.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Cover inside out",
+     "text": "Turn the duvet cover inside out. Reach in and hold the two far corners from the inside.",
+     "alt": "Two arms reach inside an inside-out duvet cover to hold its far corners.",
+     "image": "change-bed-4-b3af7461.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Grab and flip",
+     "text": "Still holding them, pinch the top corners of the duvet. Lift, and shake the cover down over it.",
+     "alt": "Two hands grip the top corners while the cover drops down over the duvet.",
+     "image": "change-bed-5-7adaefac.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Shake and button",
+     "text": "Hold the open end and shake until the corners fill. Do up the buttons and lay it flat.",
+     "alt": "A hand does up the buttons at the end of the duvet cover.",
+     "image": "change-bed-6-f96ee007.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Once a week is ideal",
+     "text": "Every two weeks at most. Pick a day, so you don’t have to remember.",
+     "alt": "A calendar with the same day marked every week.",
+     "image": "change-bed-7-23d1b200.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "vacuum",
+   "title": "Vacuum a room",
+   "area": "room",
+   "minutes": 15,
+   "needs": "A vacuum cleaner",
+   "search": "hoover hoovering carpet floor dust vacuum cleaner",
+   "added": "2027-01-01",
+   "cover": "vacuum-5-0d1d4ec0.heic",
+   "panels": [
+    {
+     "title": "Clear the floor",
+     "text": "Cables, socks, coins. Pick up anything small enough to be sucked in or long enough to get tangled.",
+     "alt": "A teenager, seen from behind, reaches for a cable, a sock and a coin on the floor. A vacuum cleaner waits nearby.",
+     "image": "vacuum-1c-24ccaff7.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "vacuum-1-85b38f22.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Check it’s not full",
+     "text": "If the dust is near the line, empty it into the bin first. A full one loses suction.",
+     "alt": "A dust container, filled to below the line marked Max.",
+     "image": "vacuum-2-adc91fae.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Pick the setting",
+     "text": "Carpets and hard floors need different settings. Look for a switch on the head or the handle. Not sure which is which? Check the manual.",
+     "alt": "The same vacuum head twice, with its switch one way for carpet and the other way for a hard floor.",
+     "image": "vacuum-3-96ad0333.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Start far from the door",
+     "text": "Begin in the furthest corner and work back. You won’t walk over the bit you’ve just done.",
+     "alt": "A room seen from above. A line goes back and forth from the far corner to the door.",
+     "image": "vacuum-4-76bab39c.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Go slowly",
+     "text": "Push forward, pull back, then move across by half a width. Going slowly means you don’t miss bits.",
+     "alt": "The vacuum head moves slowly forwards and back along a strip of carpet.",
+     "image": "vacuum-5-0d1d4ec0.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Do the edges",
+     "text": "Dust collects along the skirting board. Use the narrow nozzle there and behind the door.",
+     "alt": "A hand runs a narrow nozzle along the skirting board.",
+     "image": "vacuum-6-9c9e3601.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Pull the plug, not the cable",
+     "text": "Switch off at the wall, then hold the plug itself. Wind up the cable and empty the dust.",
+     "alt": "A hand holds the plug itself to pull it from the socket.",
+     "image": "vacuum-7-524a1a89.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "clean-bathroom",
+   "title": "Clean the bathroom",
+   "area": "bathroom",
+   "minutes": 20,
+   "needs": "Bathroom spray, toilet cleaner, two cloths, gloves",
+   "search": "toilet sink shower bath loo bleach mould taps",
+   "added": "2027-01-01",
+   "cover": "clean-bathroom-5-ab21a66c.heic",
+   "panels": [
+    {
+     "title": "Open the window",
+     "text": "Let fresh air in before you start, and put gloves on. Read the label on anything you’re going to use.",
+     "alt": "A teenager, seen from behind, opens a bathroom window before starting.",
+     "image": "clean-bathroom-1c-6b9a2da4.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "clean-bathroom-1-fe8db542.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Never mix products",
+     "text": "Bleach mixed with other cleaners can make a poisonous gas. Use one product at a time and rinse it away.",
+     "alt": "A bottle of bleach and a bottle of cleaner, with a large cross between them.",
+     "image": "clean-bathroom-2-ac5a9657.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Toilet cleaner in first",
+     "text": "Squirt it under the rim and leave it to work. The label says how long. Close the lid while you wait.",
+     "alt": "A gloved hand squirts cleaner under the rim of the toilet.",
+     "image": "clean-bathroom-3-81643f93.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Sink and taps",
+     "text": "Wet cloth, a little bathroom spray. Wipe round the taps, where the grime hides, then rinse.",
+     "alt": "A gloved hand wipes a tap with a cloth.",
+     "image": "clean-bathroom-4-3a29a21e.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Shower or bath",
+     "text": "Spray the walls and the bath, and wait a few minutes. Wipe from the top down, then rinse it all off.",
+     "alt": "A gloved hand sprays shower tiles, with an arrow pointing from top to bottom.",
+     "image": "clean-bathroom-5-ab21a66c.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Back to the toilet",
+     "text": "Scrub inside and under the rim, then flush. Wipe the handle and seat with a different cloth or paper.",
+     "alt": "A gloved hand scrubs inside the toilet with a brush.",
+     "image": "clean-bathroom-6-cd2bade5.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Wash your hands",
+     "text": "Soap, warm water, 20 seconds. Put the used cloths in the wash and leave the window open.",
+     "alt": "Two hands wash with soap under running water.",
+     "image": "clean-bathroom-7-88e10433.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "shower-fresh",
+   "title": "Shower, deodorant, clean clothes",
+   "area": "you",
+   "minutes": 15,
+   "needs": "Soap or shower gel, a towel, deodorant",
+   "search": "smell bo body odour sweat hygiene wash hair teeth deodorant clean",
+   "added": "2027-01-01",
+   "cover": "shower-fresh-7-41a2c9e7.heic",
+   "panels": [
+    {
+     "title": "A quick shower",
+     "text": "Sweat glands get busier in your teens. It happens to everyone, and a wash each day takes care of it.",
+     "alt": "A shower running behind a curtain, with a towel on the rail and clean clothes on a stool.",
+     "image": "shower-fresh-1c-1f838f98.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "shower-fresh-1-1d9c21b0.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Where it matters",
+     "text": "Use soap or shower gel on your armpits, groin and feet. For your genitals, warm water is enough. Soap can dry the skin there.",
+     "alt": "A bottle of shower gel beside three labels: armpits, groin and feet.",
+     "image": "shower-fresh-2-61bc43b2.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Hair when it needs it",
+     "text": "Oily hair may need washing every day or two. Dry or curly hair needs it less often. Rinse until the water runs clear.",
+     "alt": "A bottle of shampoo beside a week with three days marked. It says Every few days.",
+     "image": "shower-fresh-3-05c21071.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Dry off properly",
+     "text": "Between your toes too. Hang the towel up afterwards so it’s dry for next time.",
+     "alt": "A towel spread out on a rail to dry.",
+     "image": "shower-fresh-4-fab02b15.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Deodorant on clean skin",
+     "text": "Deodorant covers smells. Antiperspirant cuts down sweat. Many do both, so check the label.",
+     "alt": "A hand holds a deodorant with its cap off.",
+     "image": "shower-fresh-5-22f33d1b.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Fresh pants and socks",
+     "text": "Clean ones every day, and after sport. Yesterday’s T-shirt undoes all the good work.",
+     "alt": "Folded clothes with clean pants and a clean sock.",
+     "image": "shower-fresh-6-5988ef7c.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Teeth, twice a day",
+     "text": "Two minutes, last thing at night and one other time. Spit, but don’t rinse.",
+     "alt": "A hand holds a toothbrush with toothpaste. A label says 2 min.",
+     "image": "shower-fresh-7-41a2c9e7.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  }
+ ],
+ "guides": [
+  {
+   "id": "washing-symbols",
+   "title": "What the label means",
+   "text": "The symbols on the label inside your clothes, in the order you’ll usually see them.",
+   "rules": [
+    {
+     "title": "A cross",
+     "text": "means don’t"
+    },
+    {
+     "title": "More dots",
+     "text": "mean more heat"
+    },
+    {
+     "title": "Bars underneath",
+     "text": "mean be gentler"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Washing",
+     "text": "The number is the hottest it can go. Cooler is always fine.",
+     "symbols": [
+      {
+       "text": "40 degrees or cooler",
+       "image": "symbol-tub40-27062b3d.heic",
+       "width": 100,
+       "height": 90
+      },
+      {
+       "text": "One bar: gentle cycle, smaller load",
+       "image": "symbol-gentle-32b5cc69.heic",
+       "width": 100,
+       "height": 90
+      },
+      {
+       "text": "Two bars: wool cycle, small load",
+       "image": "symbol-wool-254b63af.heic",
+       "width": 100,
+       "height": 90
+      },
+      {
+       "text": "Wash by hand, 40 or cooler",
+       "image": "symbol-hand-e0d2c505.heic",
+       "width": 100,
+       "height": 90
+      },
+      {
+       "text": "Don’t wash it",
+       "image": "symbol-nowash-61490e13.heic",
+       "width": 100,
+       "height": 90
+      }
+     ]
+    },
+    {
+     "title": "Bleach",
+     "text": "Many detergents contain some bleach, so check the pack.",
+     "symbols": [
+      {
+       "text": "Any bleach is fine",
+       "image": "symbol-tri-f66acffc.heic",
+       "width": 100,
+       "height": 90
+      },
+      {
+       "text": "Oxygen bleach only, not chlorine",
+       "image": "symbol-oxy-e9239ee9.heic",
+       "width": 100,
+       "height": 90
+      },
+      {
+       "text": "No bleach",
+       "image": "symbol-nobleach-b5cf09c2.heic",
+       "width": 100,
+       "height": 90
+      }
+     ]
+    },
+    {
+     "title": "Drying",
+     "text": "A circle inside means the tumble dryer.",
+     "symbols": [
+      {
+       "text": "Tumble dry, normal heat",
+       "image": "symbol-tum2-083001be.heic",
+       "width": 100,
+       "height": 90
+      },
+      {
+       "text": "Tumble dry, low heat",
+       "image": "symbol-tum1-c9686780.heic",
+       "width": 100,
+       "height": 90
+      },
+      {
+       "text": "Don’t tumble dry",
+       "image": "symbol-notum-58e9ed17.heic",
+       "width": 100,
+       "height": 90
+      },
+      {
+       "text": "Hang it up to dry",
+       "image": "symbol-line-680a05f5.heic",
+       "width": 100,
+       "height": 90
+      },
+      {
+       "text": "Lay it flat to dry",
+       "image": "symbol-flat-c5f58bad.heic",
+       "width": 100,
+       "height": 90
+      }
+     ]
+    },
+    {
+     "title": "Ironing",
+     "text": "More dots, hotter iron.",
+     "symbols": [
+      {
+       "text": "Cool iron, no steam",
+       "image": "symbol-iron1-417af084.heic",
+       "width": 100,
+       "height": 90
+      },
+      {
+       "text": "Medium iron",
+       "image": "symbol-iron2-9d969039.heic",
+       "width": 100,
+       "height": 90
+      },
+      {
+       "text": "Hot iron",
+       "image": "symbol-iron3-76c263e6.heic",
+       "width": 100,
+       "height": 90
+      },
+      {
+       "text": "Don’t iron it",
+       "image": "symbol-noiron-52cee803.heic",
+       "width": 100,
+       "height": 90
+      }
+     ]
+    },
+    {
+     "title": "Dry cleaning",
+     "text": "The letter inside is for the cleaner, not you.",
+     "symbols": [
+      {
+       "text": "A dry cleaner can clean it",
+       "image": "symbol-pro-cd4cae05.heic",
+       "width": 100,
+       "height": 90
+      },
+      {
+       "text": "Don’t dry clean it",
+       "image": "symbol-nodry-e652f5d7.heic",
+       "width": 100,
+       "height": 90
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "studio": [
+  {
+   "name": "Sillagio",
+   "text": "Your fragrance collection, ranked your way: what to wear today, what you wore, and every compliment.",
+   "url": "https://apps.apple.com/app/id6823579084",
+   "icon": "sillagio-icon.png"
+  }
+ ]
+}
