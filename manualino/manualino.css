@@ -1,12 +1,12 @@
 /* Manualino: teal page, one warm accent. Support and privacy pages use the studio colours. */
 .app-manualino { --accent: #1f6f7c; }
 @media (prefers-color-scheme: dark) { .app-manualino { --accent: #7fc4cf; } }
-.comic-body { --surface: #123540; --text: #f6ece1; --muted: #c9d6d4; --rule: #2b6570; --focus: #ffc46b; --mark: #f6ece1; --accent: #ffc46b; color-scheme: dark; background: var(--surface); }
-.comic-page { max-width: 1000px; }
-.comic-hero { display: flex; gap: 20px; align-items: center; }
-.comic-hero img { border-radius: 22.37%; flex: none; }
-.comic-hero h1, .comic-head h1 { font-size: clamp(38px, 7vw, 60px); font-weight: 500; line-height: 1.05; letter-spacing: -0.01em; }
-.comic-hero p, .comic-head p { margin: 8px 0 0; color: var(--muted); font-size: 18px; }
+.howto-body { --surface: #123540; --text: #f6ece1; --muted: #c9d6d4; --rule: #2b6570; --focus: #ffc46b; --mark: #f6ece1; --accent: #ffc46b; color-scheme: dark; background: var(--surface); }
+.howto-page { max-width: 1000px; }
+.howto-hero { display: flex; gap: 20px; align-items: center; }
+.howto-hero img { border-radius: 22.37%; flex: none; }
+.howto-hero h1, .howto-head h1 { font-size: clamp(38px, 7vw, 60px); font-weight: 500; line-height: 1.05; letter-spacing: -0.01em; }
+.howto-hero p, .howto-head p { margin: 8px 0 0; color: var(--muted); font-size: 18px; }
 .crumb { margin-bottom: var(--space-3); }
 .crumb a { display: inline-flex; gap: 10px; align-items: center; min-height: 44px; text-decoration: none; font-weight: 600; }
 .crumb img { border-radius: 22.37%; }
