@@ -1,6 +1,6 @@
 {
- "version": "36980d67a267",
- "revision": 5,
+ "version": "ebf2759ef270",
+ "revision": 6,
  "format": 1,
  "areas": [
   {
@@ -18,6 +18,10 @@
   {
    "id": "bathroom",
    "title": "Bathroom"
+  },
+  {
+   "id": "home",
+   "title": "Around the house"
   },
   {
    "id": "you",
@@ -823,6 +827,445 @@
      "text": "Two minutes, last thing at night and one other time. Spit, but don’t rinse.",
      "alt": "A hand holds a toothbrush with toothpaste. A label says 2 min.",
      "image": "shower-fresh-7-41a2c9e7.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "put-shopping-away",
+   "title": "Put the shopping away",
+   "area": "kitchen",
+   "minutes": 10,
+   "needs": "A clear worktop",
+   "search": "fridge freezer groceries food shopping unpack load store shelves raw meat where does it go",
+   "added": "2027-01-02",
+   "cover": "put-shopping-away-4-7083e03b.heic",
+   "panels": [
+    {
+     "title": "Cold things first",
+     "text": "Put the frozen food away, then the fridge food. Tins and pasta can wait.",
+     "alt": "A teenager, seen from behind, puts food into an open fridge. Two shopping bags wait on the worktop.",
+     "image": "put-shopping-away-1c-403989cf.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "put-shopping-away-1-c7da0dda.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Old food to the front",
+     "text": "Move what’s already there to the front and put the new things behind it. Then the older food gets eaten first.",
+     "alt": "A tub marked Old is pulled to the front of a shelf, with one marked New behind it.",
+     "image": "put-shopping-away-2-1153f9a4.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Raw meat at the bottom",
+     "text": "Keep raw meat, chicken and fish sealed, on the bottom shelf. Then nothing can drip onto other food.",
+     "alt": "Raw meat in a covered tray sits on the bottom shelf, below everything else.",
+     "image": "put-shopping-away-3-5d48cad1.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Ready-to-eat food above",
+     "text": "Cheese, yoghurt and leftovers go on the higher shelves. Keep leftovers covered.",
+     "alt": "Cheese, tubs and a covered plate on the higher shelves. Raw meat is below, under a dividing line.",
+     "image": "put-shopping-away-4-7083e03b.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Fill the drawer",
+     "text": "Salad and most vegetables go in the drawer. Bananas stay out of the fridge.",
+     "alt": "Carrots, lettuce and a tomato in the fridge drawer. Bananas sit outside on the worktop.",
+     "image": "put-shopping-away-5-83aaa89e.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Date the freezer bags",
+     "text": "Close them tightly and write the date on. You can freeze food up to and including its use-by date.",
+     "alt": "A hand writes the date, 2 January, on a freezer bag of peas.",
+     "image": "put-shopping-away-6-269547a3.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Check the door shuts",
+     "text": "Don’t cram it full. The fridge should be at 5°C or colder, and a door left open warms everything up.",
+     "alt": "A closed fridge, with a display showing 5 degrees.",
+     "image": "put-shopping-away-7-0531f1dc.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "clean-after-cooking",
+   "title": "Clean up after cooking",
+   "area": "kitchen",
+   "minutes": 10,
+   "needs": "Washing-up liquid, two clean cloths",
+   "search": "wipe kitchen worktop counter hob cooker surfaces mess crumbs leftovers grease",
+   "added": "2027-01-02",
+   "cover": "clean-after-cooking-5-e05d34a1.heic",
+   "panels": [
+    {
+     "title": "Clear everything away",
+     "text": "Food back in the cupboard, dishes to the sink. You can’t clean round things.",
+     "alt": "A teenager, seen from behind, at a worktop with food, plates and a pan left out.",
+     "image": "clean-after-cooking-1c-36fb2a1c.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "clean-after-cooking-1-74cb89cd.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Save the leftovers",
+     "text": "Put them in a shallow tub so they cool fast. Into the fridge within one to two hours, or one hour for rice.",
+     "alt": "A shallow tub of hot food, with a sign saying 1 to 2 hours.",
+     "image": "clean-after-cooking-2-ed8cc86d.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Check the hob is off",
+     "text": "Every ring, every time. Then let it cool before you touch it. It can still be hot when it looks cold.",
+     "alt": "A hand turns the last knob on the hob to off. One ring is still hot.",
+     "image": "clean-after-cooking-3-47987cb0.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Crumbs first",
+     "text": "Sweep them up with a dry cloth and put them in the bin. Wet crumbs just smear around.",
+     "alt": "A hand sweeps dry crumbs along the worktop with a cloth.",
+     "image": "clean-after-cooking-4-06c714d0.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Wipe with hot soapy water",
+     "text": "Use a clean cloth and work from the back to the front. After raw meat, finish with a kitchen disinfectant spray.",
+     "alt": "A hand wipes the worktop with a soapy cloth. A spray bottle stands behind.",
+     "image": "clean-after-cooking-5-e05d34a1.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Now the cool hob",
+     "text": "Wipe off spills with the soapy cloth. If something’s stuck, lay the wet cloth on it for a few minutes first.",
+     "alt": "A hand wipes towards a stuck-on spill on the cool hob.",
+     "image": "clean-after-cooking-6-5efba79e.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Swap the cloth",
+     "text": "Put the used one in the wash and get a clean one out. A dirty cloth spreads germs around.",
+     "alt": "A used cloth in the washing machine, and a pile of clean ones.",
+     "image": "clean-after-cooking-7-7e72db88.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "store-wash-fruit",
+   "title": "Store and wash fruit",
+   "area": "kitchen",
+   "minutes": 10,
+   "needs": "Kitchen paper, a bowl",
+   "search": "fruit apples berries strawberries bananas grapes baking soda bicarbonate mouldy last longer fresh",
+   "added": "2027-01-02",
+   "cover": "store-wash-fruit-5-e127cd2f.heic",
+   "panels": [
+    {
+     "title": "Take out the bad ones",
+     "text": "Check for anything mouldy or squashed and get rid of it. Mould spreads to whatever it’s touching.",
+     "alt": "A teenager, seen from behind, sorts fruit on a worktop. Two bad strawberries are on a separate plate.",
+     "image": "store-wash-fruit-1c-eb86dcd5.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "store-wash-fruit-1-dc11794f.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Keep berries cold and dry",
+     "text": "Put them in the fridge unwashed, with kitchen paper underneath to soak up any damp.",
+     "alt": "A box of strawberries in the fridge, sitting on folded kitchen paper.",
+     "image": "store-wash-fruit-2-e258b1f3.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Bananas on their own",
+     "text": "Keep them out of the fridge, away from other fruit. They give off a gas that makes it ripen faster.",
+     "alt": "Bananas on one side of a line, and a bowl of apples on the other.",
+     "image": "store-wash-fruit-3-24c593fb.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Wash it when you eat it",
+     "text": "Fruit that’s put away wet goes off sooner. Only wash what you’re about to eat.",
+     "alt": "Dry strawberries in a box marked Wash later. Strawberries being rinsed are marked Eating now.",
+     "image": "store-wash-fruit-4-fdfc3a7f.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Rub it under the tap",
+     "text": "Cold running water and clean hands, even if you’re going to peel it. No soap or washing-up liquid.",
+     "alt": "Two hands rub an apple under a running tap.",
+     "image": "store-wash-fruit-5-e127cd2f.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Bicarbonate for apples",
+     "text": "If you like, soak them for 12 to 15 minutes with a teaspoon in half a litre of water, then rinse. It helps clean pesticides off the skin.",
+     "alt": "A hand tips a spoonful of bicarbonate of soda into a bowl of water with apples in it.",
+     "image": "store-wash-fruit-6-b233e350.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Dry it, eat it",
+     "text": "Pat it dry with kitchen paper or a clean towel.",
+     "alt": "A hand dries an apple with a cloth.",
+     "image": "store-wash-fruit-7-bb897cc0.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "get-stain-out",
+   "title": "Get a stain out",
+   "area": "clothes",
+   "minutes": 15,
+   "needs": "A clean cloth, cold water, liquid detergent",
+   "search": "stains spill ketchup blood grass ink sauce tea coffee mark spot remove",
+   "added": "2027-01-02",
+   "cover": "get-stain-out-3-3a1734bd.heic",
+   "panels": [
+    {
+     "title": "Be quick",
+     "text": "A fresh stain comes out far more easily than one that’s had a day to dry.",
+     "alt": "A teenager, seen from behind, holds up a T-shirt with a stain on the front, next to a sink.",
+     "image": "get-stain-out-1c-7c963e88.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "get-stain-out-1-aca9b506.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Read the label",
+     "text": "If the washing tub is crossed out, don’t wash it. Take it to a dry cleaner and say what was spilled.",
+     "alt": "A hand holds a care label with four washing symbols.",
+     "image": "get-stain-out-2-049d8cd6.heic",
+     "width": 453,
+     "height": 320,
+     "guide": "washing-symbols"
+    },
+    {
+     "title": "Press, don’t rub",
+     "text": "Lift off any lumps with a spoon, then press with a clean cloth. Rubbing spreads the stain.",
+     "alt": "A hand presses a cloth onto a stain.",
+     "image": "get-stain-out-3-3a1734bd.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Rinse with cold water",
+     "text": "Hot water can set blood, egg and milk for good. If you don’t know what the stain is, use cold.",
+     "alt": "Two hands hold stained fabric under a cold tap.",
+     "image": "get-stain-out-4-5d260d1e.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Add a little detergent",
+     "text": "Test it on a hidden bit first. Dab it on the stain and leave it for as long as the bottle says.",
+     "alt": "A hand drips detergent onto a faded stain.",
+     "image": "get-stain-out-5-f9c581e3.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Wash it as usual",
+     "text": "Go by the label. For blood, choose a cool wash.",
+     "alt": "A T-shirt in a washing machine set to 30 degrees.",
+     "image": "get-stain-out-6-bc491fef.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Check before you dry it",
+     "text": "Still there? Start again while it’s wet. The heat of a dryer can fix a stain in place.",
+     "alt": "A T-shirt with a faint stain circled. The dryer beside it has a cross on it.",
+     "image": "get-stain-out-7-85c8719e.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "clean-toilet",
+   "title": "Clean the toilet",
+   "area": "bathroom",
+   "minutes": 10,
+   "needs": "Toilet cleaner, toilet brush, gloves, cloth or paper",
+   "search": "loo bog toilet blocked plunger unblock bowl brush smell limescale stains",
+   "added": "2027-01-02",
+   "cover": "clean-toilet-3-2dfdd3f0.heic",
+   "panels": [
+    {
+     "title": "Gloves on, window open",
+     "text": "Read the label on the toilet cleaner. Use one product, never two together. Mixed cleaners can make a poisonous gas.",
+     "alt": "A teenager wearing gloves, seen from behind, in a bathroom with the window open. Toilet cleaner and a brush stand nearby.",
+     "image": "clean-toilet-1c-756b6285.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "clean-toilet-1-0e1fba07.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Blocked? Fix that first",
+     "text": "Don’t flush again, or it may overflow. Before any cleaner goes in, cover the hole with a toilet plunger. Push and pull until it drains.",
+     "alt": "A gloved hand pushes a plunger up and down in a toilet full of water.",
+     "image": "clean-toilet-2-6ea97aad.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Cleaner under the rim",
+     "text": "Lift the seat and squirt all the way round. Leave it to work for as long as the label says.",
+     "alt": "A gloved hand squirts cleaner under the rim of the toilet.",
+     "image": "clean-toilet-3-2dfdd3f0.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Wipe the outside",
+     "text": "While you wait, use a cloth and warm soapy water. Handle first, then the lid, then the seat.",
+     "alt": "A gloved hand wipes the flush handle. Numbers show the order: handle, lid, seat.",
+     "image": "clean-toilet-4-9f8fb808.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Now scrub",
+     "text": "Brush under the rim, round the sides and down into the bend. Then flush.",
+     "alt": "A gloved hand scrubs inside the toilet with a brush.",
+     "image": "clean-toilet-5-cd2bade5.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Let the brush drip",
+     "text": "Trap the handle under the seat so the brush dries over the bowl. Ten minutes is enough.",
+     "alt": "A toilet brush held in place by the seat, dripping into the bowl.",
+     "image": "clean-toilet-6-13e7c420.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Wash your hands",
+     "text": "Gloves off, then soap and warm water for 20 seconds. Put the cloth in the wash, away from the kitchen ones.",
+     "alt": "Two hands wash with soap under running water for 20 seconds.",
+     "image": "clean-toilet-7-92215c56.heic",
+     "width": 453,
+     "height": 320
+    }
+   ]
+  },
+  {
+   "id": "take-bins-out",
+   "title": "Take the bins out",
+   "area": "home",
+   "minutes": 10,
+   "needs": "A new bin bag",
+   "search": "rubbish trash garbage recycling bin bag collection day batteries vapes",
+   "added": "2027-01-02",
+   "cover": "take-bins-out-2-b88b6d03.heic",
+   "panels": [
+    {
+     "title": "Check what’s going out",
+     "text": "Look up the day and which bin it is. Your council’s website usually tells you both.",
+     "alt": "A teenager, seen from behind, checks a calendar marked Bin day, beside a full rubbish bin and a recycling bin.",
+     "image": "take-bins-out-1c-cc780e26.heic",
+     "width": 453,
+     "height": 320,
+     "wide": {
+      "image": "take-bins-out-1-0e97141c.heic",
+      "width": 924,
+      "height": 400
+     }
+    },
+    {
+     "title": "Tie it before it’s full",
+     "text": "Leave enough bag to knot. Don’t push rubbish down with your hands, because something sharp could be in there.",
+     "alt": "Two hands tie the top of a bin bag.",
+     "image": "take-bins-out-2-b88b6d03.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Rinse and squash",
+     "text": "Give tins, bottles and tubs a quick rinse. They don’t need to be spotless. Flatten boxes.",
+     "alt": "A hand rinses a tin under the tap. A cardboard box is flattened beside it.",
+     "image": "take-bins-out-3-f3a2db57.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Recycling goes in loose",
+     "text": "Most places don’t want it in a plastic bag. Rules vary, so check what yours takes.",
+     "alt": "Loose tins and bottles in a recycling bin. A filled plastic bag has a cross on it.",
+     "image": "take-bins-out-4-e3789f23.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Never batteries or vapes",
+     "text": "They can catch fire in the lorry. Take them to a shop or recycling centre that collects them.",
+     "alt": "Two batteries and a vape beside a bin marked with a cross.",
+     "image": "take-bins-out-5-6a82cf66.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Put a new bag in",
+     "text": "Wipe the bin if it smells. Open the bag right out and fold the top over the rim.",
+     "alt": "Two hands fold the edge of a new bag over the rim of a bin.",
+     "image": "take-bins-out-6-973f6291.heic",
+     "width": 453,
+     "height": 320
+    },
+    {
+     "title": "Out it goes",
+     "text": "Lid closed, in the usual place. Bring the bin back once it’s been emptied, then wash your hands.",
+     "alt": "Two wheelie bins outside with their lids closed.",
+     "image": "take-bins-out-7-698015ec.heic",
      "width": 453,
      "height": 320
     }
